@@ -1,46 +1,44 @@
 <div align="center">
 
-# 🏮 深夜像素排档 · Midnight Pixel Stall (v2.6)
+# 🏮 深夜像素排档 · 终极版 v4.0
 
-**零平台耦合 · 零外网依赖 · 原创伪像素风深夜大排档模拟经营 H5 游戏**
+**原创高精度伪像素风 · 100% 离线自包含 · 零外网依赖的深夜大排档模拟经营游戏**
 
 [![Play Online](https://img.shields.io/badge/🎮_立即在线试玩-GitHub_Pages-ff8a30?style=for-the-badge)](https://like-study1.github.io/midnight-pixel-stall/)
-[![Version](https://img.shields.io/badge/Version-v2.6-ffd659?style=for-the-badge)](#)
+[![Version](https://img.shields.io/badge/Version-v4.0_终极版-ffd659?style=for-the-badge)](#)
 [![Engine](https://img.shields.io/badge/Engine-Canvas_2D_%2F_Pure_ESM-5ee39a?style=for-the-badge)](#)
 [![License](https://img.shields.io/badge/License-MIT-6cd9ff?style=for-the-badge)](./LICENSE)
 
 <p>
   <a href="https://like-study1.github.io/midnight-pixel-stall/">
-    <img src="./cover.png" alt="深夜像素排档封面" width="300" />
+    <img src="./cover.png" alt="深夜像素排档终极版封面" width="300" />
   </a>
 </p>
 
-**[👉 点此直接开玩（支持手机竖屏 & 桌面浏览器）](https://like-study1.github.io/midnight-pixel-stall/)**
+**[👉 点此直接开玩（支持手机竖屏 & 电脑宽屏）](https://like-study1.github.io/midnight-pixel-stall/)**
 
 </div>
 
 ---
 
-## ✨ 游戏特色
+## ✨ v4.0 终极版核心特色
 
-- **4 大菜系 · 12 道招牌夜宵**
-  - **烧烤**：炭火烤串、蜜汁烤鸡翅、蒜蓉烤生蚝
-  - **主食**：秘制卷饼、铁板炒饭、脆皮锅贴
-  - **粉面**：深夜拉面、酸辣肥肠粉、招牌海鲜锅
-  - **海鲜**：铁板鳗鱼饭、麻辣小龙虾、炭烤大龙虾
-- **3 款手打饮品与精准倒饮机制**：热绿茶、冰扎啤、冰块水，卡点倒出「完美饮品」享 `1.35×` 收益加成与双倍狂热充能。
-- **🔥 满堂红狂热时刻（Fever Mode）**：攒满 15 点狂热能量触发 9 秒狂热（烹饪提速 `1.4×`、小费加成），结束后进入 12 秒冷却；顾客等怒离场将清零能量，节奏爽快刺激。
-- **👥 8 位个性员工协同与 4 级扩店**：从「街边小排档」一路扩建到「深夜旗舰店」，解锁最多 4 席吧台、4 口炉灶与 4 个在岗员工位；支持扩店自动上岗与一键替换上岗（林小满、赵大奔、王翠花、周铁柱、许清茶、苏糖糖、顾承豪、陈老爹）。
-- **🌙 12 天特色关卡 + 无限无尽模式**：每日夜间事件轮换，外加 **30 位食客图鉴** 与 **10 项经营成就**。
-- **💾 纯本地离线运行**：168 枚原创像素精灵图集 + 12 份预制 44.1 kHz MP3 音效/BGM + 1,248 字形中文字体子集，全量打包在仓库内，配合 `localStorage` 自动保存进度（支持手机端添加到主屏幕以 PWA 模式畅玩）。
-
----
-
-## 🎮 玩法简介
-
-1. **看单备餐**：点击底部饮品槽或炉灶菜品，按食客需求即时出餐。
-2. **补料与擦桌**：原料不足及时点按补给站，食客用完餐后迅速擦桌收碗可拿额外小费。
-3. **养店升级**：每日打烊后用金币研发新菜、升级招牌菜价、扩建摊位、招募并培训员工，冲刺更高营业额！
+- **📱 手机 / 电脑双形态自适应**
+  - **手机竖屏**：全屏像素画布 + 顶部精简快捷栏（改店名 / 挑战 / 存档 / 纪念图 / 设置），零遮挡游戏界面，支持添加到主屏幕离线畅玩；
+  - **电脑宽屏**：居中像素排档主舞台 + 左右侧边栏（排档招牌自由改名与随机换名、模式切换、存档与换设备转移、今日营业动态、声音与画质设置、键盘操作说明、排档纪念图），支持一键「全屏游玩」。
+- **🌃 四城动态光影与实时天气**：**海港老巷（萤火）→ 霓虹不夜街（细雨）→ 灯桥水乡夜（落樱）→ 云端江景天台（流星）**，随营业进度自然流转黄昏暮色、繁星深夜、午夜极深与破晓微光；升级 360×780 高精烘焙夜景与 211 枚无损像素精灵。
+- **✋ 全手势 + 键盘双操作**：支持**拖动上菜**、**按住倒酒**、**滑动擦桌**，同时完整兼容轻松单击；电脑支持全套键盘快捷操作（`1-3` / `Q-Y` / `A-F` / `Z/X/C` / `Space` / `G` / `P`）与按键提示开关。
+- **🍢 5 大菜系 · 20 道硬菜 + 5 款可升级饮品 + 深夜研发台**
+  - 新增第 5 菜系「料理」（**暖锅关东煮**一锅三捞、爆汁玉子烧、酥炸天妇罗、寿喜肥牛锅）及 4 道常客羁绊隐藏私房菜；
+  - 新增 **桂花酸梅汤** 与 **温热清酒壶**，支持吧台自由搭配与升级；
+  - **深夜私房菜研发台**：5 主料 × 5 灵魂汤酱 × 4 点睛配料 = 100 种创意组合，支持自由起名并由全 8 名员工协作烹煮。
+- **🔥 丰富局内与长线玩法**
+  - **可选猛火颠勺**（亲手掌火 / 保持原样自由切换）、灵魂点料客制加码、老客趁热续单链（`×1.5 → ×2.5`）、自控满堂红大招、门口递试吃与敲钟吆喝、4 种深夜突发名场面；
+  - **四幕美食大考 & 通关烟花庆典**（第 3 / 6 / 9 / 12 天）+ **每日全员同局 90 秒极限挑战**；
+  - **午夜进货与传说金星**、**30 位食客 5 心羁绊手账**、**实景排档装潢与预设门头**、**旧分店派驻闲置员工收租分红**、**暂停 / 设置 / 公告三分离**。
+- **🎵 独立声音调节 & 💾 自动保存与换设备备份**
+  - 总音量、背景音乐、游戏音效、环境声 4 项独立可调，内置五声音阶连击音效与四城夜景环境声；
+  - 提供 3 份独立存档（`存档 1 / 2 / 3`），自动保存进度，支持存档码与本地备份文件随时跨设备转移，并可一键保存专属排档纪念图。
 
 ---
 
@@ -48,24 +46,31 @@
 
 ```text
 .
-├── index.html                  # 竖屏自适应入口页（含中文字体、PWA 与 Open Graph 元数据）
-├── manifest.webmanifest        # PWA 应用清单（支持移动端添加到主屏幕）
-├── app.js                      # 独立运行启动器（Canvas 2D、自适应留边、点按坐标换算、自动存档）
-├── audio.js                    # 标准 HTML5 <audio> 离线音频池（首次点按自动解锁）
-├── storage.js                  # localStorage 本地存档封装（v4 全字段）
-├── core/                       # 纯 ESM 核心引擎（零平台耦合，可复用至任意小游戏平台）
-│   ├── config.js               # 数值、菜系、员工、关卡、事件、图鉴与成就配置
-│   ├── engine.js               # 核心状态机与经营循环
-│   ├── renderer.js             # Canvas 2D 像素风场景与 UI 渲染器
-│   ├── pixel-sprites.js        # 精灵绘制辅助模块
-│   └── atlas-meta.js           # 精灵图集坐标元数据
+├── index.html                  # 响应式双形态入口页
+├── styles.css                  # 电脑宽屏双侧栏与手机竖屏自适应样式
+├── app.js                      # 启动器（手势/键盘桥接、存档/设置/纪念图界面）
+├── audio.js                    # 动态混音与四城环境声引擎（含兼容回退）
+├── storage.js                  # 3 份存档自动保存与换设备备份/恢复
+├── manifest.webmanifest        # 添加到主屏幕清单
+├── sw.js                       # 离线缓存服务（页面联网优先取最新）
+├── core/                       # 纯前端核心游戏引擎与渲染器
+│   ├── config.js               # 数值、菜系、员工、关卡、更新公告配置
+│   ├── v3-data.js              # 进货、食客羁绊、装潢与分店数据
+│   ├── v4-data.js              # 5 饮品、研发台、美食大考与每日挑战数据
+│   ├── v4-fx.js                # 动态柔光印章、夜色流转、天气与飞币烟花
+│   ├── engine.js               # 核心状态机与全手势/键鼠交互逻辑
+│   ├── renderer.js             # 高精像素渲染器与纪念图生成
+│   ├── pixel-sprites.js        # 精灵与兜底绘制模块
+│   └── atlas-meta.js           # 211 枚精灵图集元数据
 ├── assets/
-│   ├── sprites/                # pixel-atlas.png（168 枚精灵）、tavern-bg.png、app-icon.png
-│   └── audio/                  # bgm.mp3 + 11 种 44.1 kHz MP3 音效
+│   ├── icon-192.png / icon-512.png  # 应用图标
+│   ├── cover.png               # 1080×1920 竖版封面图
+│   ├── sprites/                # 211 枚无损像素精灵图集 + 4 座分店 360×780 夜景
+│   └── audio/                  # bgm.mp3 + 11 种 44.1 kHz 音效
 ├── fonts/
-│   ├── NotoSansSC-Subset.ttf   # 1,248 字形子集中文字体
+│   ├── NotoSansSC-Definitive.ttf    # 1,911 字形全覆盖中文字体
 │   └── OFL-NotoSansSC.txt      # SIL OFL 1.1 字体协议
-├── cover.png                   # 1080×1920 竖版封面图
+├── cover.png                   # 仓库展示封面图
 └── .github/workflows/
     └── deploy-pages.yml        # GitHub Pages 自动部署工作流
 ```
@@ -74,21 +79,21 @@
 
 ## 🛠️ 本地运行
 
-游戏采用标准 ES Modules（`<script type="module">`），请通过任意本地静态 HTTP 服务打开（不要直接双击 `file://`）：
+游戏使用标准 ES Modules，请通过任意本地静态 HTTP 服务打开（不要直接双击 `file://`）：
 
 ```bash
 # 方式一：Node.js
-npx serve .
+npx serve . -l 4173
 
 # 方式二：Python
-python -m http.server 8080
+python -m http.server 4173
 ```
 
-随后在浏览器访问 `http://localhost:8080`（推荐手机竖屏或开发者工具竖屏比例体验）。
+随后访问 `http://127.0.0.1:4173/`。
 
 ---
 
 ## 📄 开源许可
 
 - 代码部分采用 [MIT License](./LICENSE)。
-- 字体 `fonts/NotoSansSC-Subset.ttf` 源自 Noto Sans SC，遵循 [SIL Open Font License 1.1](./fonts/OFL-NotoSansSC.txt)。
+- 字体 `fonts/NotoSansSC-Definitive.ttf` 源自 Noto Sans SC，遵循 [SIL Open Font License 1.1](./fonts/OFL-NotoSansSC.txt)。

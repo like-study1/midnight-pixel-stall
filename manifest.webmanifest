@@ -1,20 +1,27 @@
 {
-  "name": "深夜像素排档",
-  "short_name": "深夜排档",
-  "description": "零依赖像素风深夜大排档模拟经营 H5 游戏（v2.6）：4大菜系12道菜、8位员工协同、满堂红狂热时刻、12天特色关卡与无尽模式。",
+  "name": "深夜像素排档：终极版 v4.0",
+  "short_name": "深夜像素排档",
+  "description": "原创像素风深夜大排档模拟经营游戏终极版：四城动态光影天气、拖动上菜与按住倒酒、深夜私房菜研发、四幕美食大考与每日挑战，支持离线游玩与换设备备份存档。",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#101528",
-  "theme_color": "#101528",
+  "orientation": "any",
+  "background_color": "#0e1324",
+  "theme_color": "#1c1018",
   "lang": "zh-CN",
+  "categories": ["games", "simulation"],
   "icons": [
     {
-      "src": "./assets/sprites/app-icon.png",
-      "sizes": "512x512",
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
